@@ -1,13 +1,13 @@
 ﻿Artiest,Type,Geboortedatum,Leeftijd,Afbeelding,Bron afbeelding,Bron leeftijd
 54 Ultra,Person,,,https://image-cdn-fa.spotifycdn.com/image/ab676161000051748fdf273bf26657879cccdc74,https://open.spotify.com/artist/6X5L6rmyvrWWu60Gx6exiZ,
-ADELA,Person,2003-11-27,22,https://commons.wikimedia.org/wiki/Special:FilePath/ADELAINNYC.jpg,https://www.wikidata.org/wiki/Q131629817,https://musicbrainz.org/artist/f40856e6-079f-4a0a-916e-9e6a5e04f646
+ADELA,Person,2003-11-27,23,https://commons.wikimedia.org/wiki/Special:FilePath/ADELAINNYC.jpg,https://www.wikidata.org/wiki/Q131629817,https://musicbrainz.org/artist/f40856e6-079f-4a0a-916e-9e6a5e04f646
 ANOTR,Group,,,https://image-cdn-ak.spotifycdn.com/image/ab6761610000517448b2dcdf9a2e05e01694cc57,https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf,
 Aaron Blommaert,Person,2002-08-07,24,https://commons.wikimedia.org/wiki/Special:FilePath/Aaron_Blommaert%2C_October_2021.jpg,https://www.wikidata.org/wiki/Q96654556,https://musicbrainz.org/artist/2d66ed4c-f2fb-489d-a66a-9722252d2910
 Alex Warren,Person,2000-09-18,26,https://commons.wikimedia.org/wiki/Special:FilePath/Image_Alex_W_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q121842162,https://musicbrainz.org/artist/609a2ea3-f446-4e31-8eef-9f7591afb55a
 Ashe,Person,1993-04-24,33,https://commons.wikimedia.org/wiki/Special:FilePath/Ashe-yellow-performance-2025.jpg,https://www.wikidata.org/wiki/Q55604295,https://musicbrainz.org/artist/36086094-c2a4-49b9-8572-0fbf12fc3409
 Ava Max,Person,1994-02-16,32,https://commons.wikimedia.org/wiki/Special:FilePath/Ava_Max_%40_HOB_San_Diego_6_19_2023_%2853352357863%29.jpg,https://www.wikidata.org/wiki/Q56755505,https://musicbrainz.org/artist/add5f522-25df-41c4-815e-0ca9f60b83e4
-Axelle Red,,,,,,
-Bart Peeters,Person,1959-11-30,66,https://commons.wikimedia.org/wiki/Special:FilePath/Bart_Peeters_bij_Student_Kickoff_2025_%2814915%29.jpg,https://www.wikidata.org/wiki/Q2885873,https://musicbrainz.org/artist/6cbddeda-39b0-4d89-90e1-b2f21295b3d0
+Axelle Red,Person,1968-02-15,58,https://i.scdn.co/image/ab6761610000e5ebee9c7f3243026592d8ac315c,https://open.spotify.com/artist/3gX7V7VCwOBz90t62hQHMw,https://musicbrainz.org/artist/2334787c-a3d6-4dd2-a9ef-9c02b35e7485
+Bart Peeters,Person,1959-11-30,67,https://commons.wikimedia.org/wiki/Special:FilePath/Bart_Peeters_bij_Student_Kickoff_2025_%2814915%29.jpg,https://www.wikidata.org/wiki/Q2885873,https://musicbrainz.org/artist/6cbddeda-39b0-4d89-90e1-b2f21295b3d0
 Bas Serra,,,,,,
 Bebe Rexha,Person,1989-08-30,37,https://commons.wikimedia.org/wiki/Special:FilePath/Bebe_Rexha_at_the_Grammy_Museum%2C_September_2026_02_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q16185856,https://musicbrainz.org/artist/db8fad3a-e131-47a1-8782-c2ee93708cdd
 Becky G,Person,1997-03-02,29,https://commons.wikimedia.org/wiki/Special:FilePath/Becky_G_2023_01_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q1393997,https://musicbrainz.org/artist/eb90c8b8-d733-4c14-a293-105c3d1ba9b3
@@ -17,10 +17,12 @@ Burna Boy,Person,1991-07-02,35,https://commons.wikimedia.org/wiki/Special:FilePa
 Cameron Whitcomb,Person,2003-03-20,23,https://image-cdn-fa.spotifycdn.com/image/ab67616100005174712f78798ce31073c16673c8,https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR,https://musicbrainz.org/artist/87ac8ea4-4663-4d81-8f6a-8a80e318e9ec
 Celien Hermans,,,,,,
 DJ Goja,,,,https://image-cdn-fa.spotifycdn.com/image/ab6761610000517406487552d1d087a63dec860b,https://open.spotify.com/artist/2bHWbDN72wdIF0Y48669zg,
+Dua Lipa,,,,,,
 Ella Langley,Person,1999-05-03,27,https://commons.wikimedia.org/wiki/Special:FilePath/Ella_Langley_2026_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q127559972,https://musicbrainz.org/artist/b16c0872-31a7-4db9-8569-0e3146fcecfc
 Faithless,Group,,,https://commons.wikimedia.org/wiki/Special:FilePath/Faithless.gif,https://www.wikidata.org/wiki/Q542071,
-Fontaines D.c.,Group,,,https://commons.wikimedia.org/wiki/Special:FilePath/Fontaines_DC_at_Loose_Ends_2019.jpg,https://www.wikidata.org/wiki/Q65056403,
 Freya Skye,Person,,,https://image-cdn-ak.spotifycdn.com/image/ab67616100005174b5de55984bbb68ae6555c477,https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn,
+HUGEL,Person,1987-12-04,38,https://i.scdn.co/image/ab6761610000e5ebf2f0c84b86e48dd70d9bcc59,https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By,https://musicbrainz.org/artist/eead7215-59da-45f5-b719-62f349ef4133
+Imael Angel,,,,,,
 Jamie Miller,Person,1997-09-09,29,https://commons.wikimedia.org/wiki/Special:FilePath/Jamie_Miller_2022.png,https://www.wikidata.org/wiki/Q106604082,https://musicbrainz.org/artist/081e71fb-4291-4a0c-a0f7-52b6c9ea8b31
 Jelly Roll,Person,1984-12-04,41,https://commons.wikimedia.org/wiki/Special:FilePath/Jellyroll_Performing_at_Global_Citizen_Festival_%E2%80%93_September_28%2C_2024_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q6176881,https://musicbrainz.org/artist/ab5a7a60-1b71-4e5b-b622-e0ae2ce84c32
 Jonas Blue,Person,1989-08-02,37,https://commons.wikimedia.org/wiki/Special:FilePath/Jonas_Blue_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q22246459,https://musicbrainz.org/artist/17678771-5799-4017-851a-319f25b6948d
@@ -31,15 +33,15 @@ KATSEYE,Group,,,https://commons.wikimedia.org/wiki/Special:FilePath/Katseye_in_S
 Kris Kross Amsterdam,Group,,,https://image-cdn-ak.spotifycdn.com/image/ab6761610000517473a7c008c663a8177c9f6af4,https://open.spotify.com/artist/4LcUpNlXFEleaLlelmkv2R,
 Kygo,Person,1991-09-11,35,https://commons.wikimedia.org/wiki/Special:FilePath/Kygo_%2828481718120%29_%282%29_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q16845512,https://musicbrainz.org/artist/ba0e7638-0cd6-4ff4-8987-c3e224d22c23
 Laura Tesoro,Person,1996-08-19,30,https://commons.wikimedia.org/wiki/Special:FilePath/ESC2016_-_Belgium_Meet_%26_Greet_14_%28crop%29_%28cropped%29_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q18225863,https://musicbrainz.org/artist/5b171695-1ea9-441a-9d39-d44f39b3538c
-Lucas & Steve,,,,,,
+Lucas & Steve,Group,,,https://commons.wikimedia.org/wiki/Special:FilePath/Lucas_%26_Steve_%40_Airbeat_One_2017.png,https://www.wikidata.org/wiki/Q24849203,
 Luísa Sonza,Person,1998-07-18,28,https://commons.wikimedia.org/wiki/Special:FilePath/Lu%C3%ADsa_Sonza_in_2022.jpg,https://www.wikidata.org/wiki/Q43193714,https://musicbrainz.org/artist/ed667cac-2fdb-4401-973b-81c5b4a1717d
 Malive,Person,,,https://image-cdn-ak.spotifycdn.com/image/ab67616100005174df90c83a6f5518167f1da889,https://open.spotify.com/artist/5JsnFhU4OqgEtNXs7Sq1Vm,
 Metejoor,Person,1991-01-04,35,https://commons.wikimedia.org/wiki/Special:FilePath/Metejoor.jpg,https://www.wikidata.org/wiki/Q98407148,https://musicbrainz.org/artist/4fd61054-7939-4c59-a117-dcea7ec9fdb4
 Miley Cyrus,,,,,,
 Milk Inc.,Group,,,https://commons.wikimedia.org/wiki/Special:FilePath/Milk_Inc.%2C_2008.jpg,https://www.wikidata.org/wiki/Q604835,
+Niels Destadsbader,Person,1988-08-19,38,https://commons.wikimedia.org/wiki/Special:FilePath/Niels_Destadsbader_bij_MNM_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q2657491,https://musicbrainz.org/artist/70d32c5f-7a11-479d-845c-73d0d2f13430
 Olivia Dean,Person,1999-03-14,27,https://commons.wikimedia.org/wiki/Special:FilePath/Olivia_Dean_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_110_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q108106738,https://musicbrainz.org/artist/15e0d608-0869-429b-898d-3d8db3ecedd5
-Pommelien Thijs,,,,,,
-ROSALÍA,Person,1992-09-25,34,https://commons.wikimedia.org/wiki/Special:FilePath/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0292_-Rosal%C3%ADa_Vila_Tobella_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q28843759,https://musicbrainz.org/artist/25f3abd9-63b5-471a-bd25-feb9672dfa11
+Pommelien Thijs,Person,2001-04-04,25,https://commons.wikimedia.org/wiki/Special:FilePath/Pommelien_Thijs_%282025%29_A.png,https://www.wikidata.org/wiki/Q20870089,https://musicbrainz.org/artist/b11dbca1-906e-423b-b567-970cfc2522f4
 Ray Dalton,Person,1991-05-10,35,https://commons.wikimedia.org/wiki/Special:FilePath/Ray_Dalton_02_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q13426816,https://musicbrainz.org/artist/6c7f57c4-8f11-4c59-9d63-bca189f343c1
 Renaud,Person,1952-05-11,74,https://commons.wikimedia.org/wiki/Special:FilePath/Renaud%2C_2017_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q1716,https://musicbrainz.org/artist/de1edf40-2b3d-4ddd-873c-e4f59585ba92
 SZA,Person,1989-11-08,37,https://commons.wikimedia.org/wiki/Special:FilePath/KendrickSZASPurs230725-19_-_54683179509_%28cropped%29_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q16210722,https://musicbrainz.org/artist/272989c8-5535-492d-a25c-9f58803e027f
@@ -49,13 +51,13 @@ Sienna Spiro,Person,2005-09-28,21,https://commons.wikimedia.org/wiki/Special:Fil
 Stella Lefty,Person,2002-08-13,24,https://commons.wikimedia.org/wiki/Special:FilePath/Stella_Lefty_%40_Moroccan_Lounge_05_06_2025_%2854847577884%29_crop.jpg,https://www.wikidata.org/wiki/Q139917009,https://musicbrainz.org/artist/e881b225-42b1-41d9-9d5e-eff55568585b
 Suzan & Freek,Group,,,https://commons.wikimedia.org/wiki/Special:FilePath/Suzan_%26_Freek_-_Boerenrock_Festival_-_2026.jpg,https://www.wikidata.org/wiki/Q60867032,
 Tame Impala,Person,1986-01-20,40,https://commons.wikimedia.org/wiki/Special:FilePath/Tame_Impala.jpg,https://www.wikidata.org/wiki/Q9619,https://musicbrainz.org/artist/63aa26c3-d59b-4da4-84ac-716b54f1ef4d
-Tate McRae,Person,2003-07-01,23,https://commons.wikimedia.org/wiki/Special:FilePath/TMRKiaForum_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q95129121,https://musicbrainz.org/artist/f9133869-f87c-459c-9aa7-2f176cda7e06
+Tate McRae,Person,2003-07-01,23,https://commons.wikimedia.org/wiki/Special:FilePath/Tate_McRae_in_Manila_01_%28cropped%29_2.jpg,https://www.wikidata.org/wiki/Q95129121,https://musicbrainz.org/artist/f9133869-f87c-459c-9aa7-2f176cda7e06
 Taylor Swift,Person,1989-12-13,36,https://commons.wikimedia.org/wiki/Special:FilePath/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png,https://www.wikidata.org/wiki/Q26876,https://musicbrainz.org/artist/20244d07-534f-4eff-b4d4-930878889970
 Teddy Swims,Person,1992-09-25,34,https://commons.wikimedia.org/wiki/Special:FilePath/Teddy_Swims_Warner_Records.jpg,https://www.wikidata.org/wiki/Q105542333,https://musicbrainz.org/artist/35feae82-8b2c-4f8f-ae7a-af5662848947
 Temper City,Group,,,https://image-cdn-ak.spotifycdn.com/image/ab6761610000517458cd69025e54b4f139005b6e,https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz,
 The Bausa,Group,,,https://commons.wikimedia.org/wiki/Special:FilePath/The_Bausa_%281%29_New_Pop_Festival_2026_Konzertmuschel_Baden-Baden_TR250008_2026-09-19_yj.jpg,https://www.wikidata.org/wiki/Q139546249,
 Topic,Person,1992-03-23,34,https://commons.wikimedia.org/wiki/Special:FilePath/2022-06-22-Tobias_Topic_LEA_Live_Entertainment_Award_15_-0219.jpg,https://www.wikidata.org/wiki/Q20804322,https://musicbrainz.org/artist/c2a0f405-2761-4177-95f0-d7031043f1ee
-Used,Person,1996-12-30,29,https://commons.wikimedia.org/wiki/Special:FilePath/Jo_Eelen_-_DJ_Used-1621160649.JPG,https://www.wikidata.org/wiki/Q105126360,https://musicbrainz.org/artist/7a32d37d-41e7-4075-95d7-4672c6fe002a
+Ultra Naté,Person,1968-03-20,58,https://commons.wikimedia.org/wiki/Special:FilePath/Ultranate.JPG,https://www.wikidata.org/wiki/Q444309,https://musicbrainz.org/artist/0004537a-4b12-43eb-a023-04009e738d2e
 Willy William,Person,1981-04-14,45,https://commons.wikimedia.org/wiki/Special:FilePath/13_juillet_Reims_Willy_William_00102.JPG,https://www.wikidata.org/wiki/Q17016749,https://musicbrainz.org/artist/afd6e960-0e48-444d-b65d-99e85cae90ba
 Zara Larsson,Person,1997-12-16,28,https://commons.wikimedia.org/wiki/Special:FilePath/Zara_Larsson_Concert_2026_%28cropped%29.jpg,https://www.wikidata.org/wiki/Q4177928,https://musicbrainz.org/artist/134e6410-6954-45d1-bd4a-0f2d2ad5471d
 sombr,Person,2005-07-05,21,https://commons.wikimedia.org/wiki/Special:FilePath/Guests_at_the_2026_Met_Gala_182.jpg,https://www.wikidata.org/wiki/Q133839234,https://musicbrainz.org/artist/502cf908-9921-48bc-bf0e-265c881c0156

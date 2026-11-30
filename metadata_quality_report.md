@@ -4,31 +4,30 @@ Dit overzicht wordt automatisch vernieuwd bij een website-update.
 Een ingevulde releasedatum blijft voorlopig totdat de eerste officiële uitgave is geverifieerd.
 
 - Nummers: 50
-- Unieke vermelde artiesten: 60
-- Artiesten zonder foto: 6
-- Artiesten zonder bevestigd debuutjaar: 8
+- Unieke vermelde artiesten: 62
+- Artiesten zonder foto: 5
+- Artiesten zonder bevestigd debuutjaar: 7
 - Artiesten zonder genre: 14
-- Artiesten zonder gender/groepsaanduiding: 8
-- Artiesten zonder gedocumenteerde identiteit: 6
-- Soloartiesten met ingevulde volledige geboortedatum: 39
+- Artiesten zonder gender/groepsaanduiding: 6
+- Artiesten zonder gedocumenteerde identiteit: 5
+- Soloartiesten met ingevulde volledige geboortedatum: 42
 - Volledige geboortedata zonder bronlink: 0
 - Soloartiesten zonder bevestigde leeftijd: 4
 - Daarvan met gedeeltelijke geboorte- of leeftijdsinformatie: 0
 - Zonder bruikbare geboorte- of leeftijdsinformatie: 4
 - Artiesten zonder land: 9
-- Nummers zonder voorlopige releasedatum: 3
-- Voorlopige releasedata nog niet als eerste officiële uitgave bevestigd: 47
+- Nummers zonder voorlopige releasedatum: 5
+- Voorlopige releasedata nog niet als eerste officiële uitgave bevestigd: 45
 - Ingevulde releasedata zonder bronlink: 0
 - Soundtrackensembles met niet-toepasselijke foto/herkomst: 0
 
 ## Ontbrekende foto's
 
-- Axelle Red
 - Bas Serra
 - Celien Hermans
-- Lucas & Steve
+- Dua Lipa
+- Imael Angel
 - Miley Cyrus
-- Pommelien Thijs
 
 ## Ontbrekende leeftijden
 
@@ -42,8 +41,7 @@ Een ingevulde releasedatum blijft voorlopig totdat de eerste officiële uitgave 
 - Axelle Red
 - Bas Serra
 - Celien Hermans
-- Fontaines D.c.
-- Lucas & Steve
+- Dua Lipa
 - Miley Cyrus
 - Pommelien Thijs
 - Renaud
@@ -52,29 +50,27 @@ Een ingevulde releasedatum blijft voorlopig totdat de eerste officiële uitgave 
 
 - 54 Ultra
 - Aaron Blommaert
-- Axelle Red
 - Bart Peeters
 - Bas Serra
 - Celien Hermans
 - DJ Goja
+- Dua Lipa
 - Freya Skye
+- Imael Angel
 - Justė
-- Lucas & Steve
 - Malive
 - Miley Cyrus
-- Pommelien Thijs
+- Niels Destadsbader
 - Sam Harper
 
 ## Ontbrekende gender/groepsaanduidingen
 
 - 54 Ultra
-- Axelle Red
 - Bas Serra
 - Celien Hermans
 - DJ Goja
-- Lucas & Steve
+- Dua Lipa
 - Miley Cyrus
-- Pommelien Thijs
 
 ## Volledige geboortedata zonder bronlink
 
@@ -93,30 +89,31 @@ Geen.
 
 ## Artiesten zonder gedocumenteerde identiteit
 
-- Axelle Red
 - Bas Serra
 - Celien Hermans
-- Lucas & Steve
+- Dua Lipa
+- Imael Angel
 - Miley Cyrus
-- Pommelien Thijs
 
 ## Ontbrekende landen
 
 - 54 Ultra
-- Axelle Red
 - Bas Serra
 - Celien Hermans
+- Dua Lipa
+- Imael Angel
 - Lucas & Steve
 - Malive
 - Miley Cyrus
-- Pommelien Thijs
 - Sam Harper
 
 ## Ontbrekende releasedata
 
-- #43 Celien Hermans - Traan Te Veel
-- #42 Miley Cyrus - Bass Persuades
-- #28 Justice & Tame Impala & SZA - Flower In A Hurricane
+- #49 HUGEL & Imael Angel & Ultra Naté - Movin' To The Sun
+- #47 Miley Cyrus - Bass Persuades
+- #44 Celien Hermans - Traan Te Veel
+- #36 Dua Lipa - Go Easy
+- #7 Justice & Tame Impala & SZA - Flower In A Hurricane
 
 ## Ingevulde releasedata zonder bronlink
 
@@ -124,7 +121,7 @@ Geen.
 
 ## Bands zonder gedocumenteerde leden
 
-Geen.
+- Lucas & Steve
 
 ## Niet van toepassing: fictieve soundtrackensembles
 
