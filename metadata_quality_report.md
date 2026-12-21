@@ -6,7 +6,7 @@ Een ingevulde releasedatum blijft voorlopig totdat de eerste officiële uitgave 
 - Nummers: 50
 - Unieke vermelde artiesten: 59
 - Artiesten zonder foto: 5
-- Artiesten zonder bevestigd debuutjaar: 5
+- Artiesten zonder bevestigd debuutjaar: 7
 - Artiesten zonder genre: 11
 - Artiesten zonder gender/groepsaanduiding: 6
 - Artiesten zonder gedocumenteerde identiteit: 5
@@ -15,19 +15,19 @@ Een ingevulde releasedatum blijft voorlopig totdat de eerste officiële uitgave 
 - Soloartiesten zonder bevestigde leeftijd: 3
 - Daarvan met gedeeltelijke geboorte- of leeftijdsinformatie: 0
 - Zonder bruikbare geboorte- of leeftijdsinformatie: 3
-- Artiesten zonder land: 9
-- Nummers zonder voorlopige releasedatum: 0
-- Voorlopige releasedata nog niet als eerste officiële uitgave bevestigd: 50
+- Artiesten zonder land: 7
+- Nummers zonder voorlopige releasedatum: 1
+- Voorlopige releasedata nog niet als eerste officiële uitgave bevestigd: 49
 - Ingevulde releasedata zonder bronlink: 0
 - Soundtrackensembles met niet-toepasselijke foto/herkomst: 0
 
 ## Ontbrekende foto's
 
 - Bas Serra
-- Finneas
+- Dean Lewis
 - Isabã¨l Usher
 - Mariah Carey
-- Norma Jean Martine
+- Natalia
 
 ## Ontbrekende leeftijden
 
@@ -38,9 +38,11 @@ Een ingevulde releasedatum blijft voorlopig totdat de eerste officiële uitgave 
 ## Ontbrekende debuutjaren
 
 - Bas Serra
-- Finneas
+- Bobby Helms
+- Dean Lewis
 - Isabã¨l Usher
 - Mariah Carey
+- Natalia
 - Norma Jean Martine
 
 ## Ontbrekende genres
@@ -49,22 +51,22 @@ Een ingevulde releasedatum blijft voorlopig totdat de eerste officiële uitgave 
 - Aaron Blommaert
 - Bas Serra
 - DJ Goja
-- Finneas
+- Dean Lewis
 - Isabã¨l Usher
 - Justė
 - Malive
 - Mariah Carey
-- Norma Jean Martine
+- Natalia
 - Sam Harper
 
 ## Ontbrekende gender/groepsaanduidingen
 
 - Bas Serra
 - DJ Goja
-- Finneas
+- Dean Lewis
 - Isabã¨l Usher
 - Mariah Carey
-- Norma Jean Martine
+- Natalia
 
 ## Volledige geboortedata zonder bronlink
 
@@ -83,26 +85,24 @@ Geen.
 ## Artiesten zonder gedocumenteerde identiteit
 
 - Bas Serra
-- Finneas
+- Dean Lewis
 - Isabã¨l Usher
 - Mariah Carey
-- Norma Jean Martine
+- Natalia
 
 ## Ontbrekende landen
 
-- 54 Ultra
 - Bas Serra
-- Finneas
+- Dean Lewis
 - Isabã¨l Usher
 - Lucas & Steve
 - Malive
 - Mariah Carey
-- Norma Jean Martine
-- Sam Harper
+- Natalia
 
 ## Ontbrekende releasedata
 
-Geen.
+- #17 Natalia - At Christmas
 
 ## Ingevulde releasedata zonder bronlink
 
